@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/APB_UART_REG/APB_UART_REG.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module APB_UART_REG
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/APB_UART_REG/tb_APB_UART_REG.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_APB_UART_REG

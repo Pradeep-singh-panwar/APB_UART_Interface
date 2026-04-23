@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Wed Apr 22 15:45:29 2026
+# Process ID: 4916
+# Current directory: C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent1760 C:\Users\Pradeep Panwar\vivado_practice\UART_TX_FIFO\UART_TX_FIFO.xpr
+# Log file: C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/vivado.log
+# Journal file: C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.xpr}
+update_compile_order -fileset sources_1

@@ -1,0 +1,12 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/ASYNC_FIFO/ASYNC_FIFO.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ASYNC_FIFO
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/B2G_convertor/B2G_convertor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module B2G_convertor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/G2B_convertor/G2B_convertor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module G2B_convertor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/UART_RX_FIFO/UART_RX_FIFO.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module UART_RX_FIFO
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/UART_rx_new/UART_rx_new.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module UART_rx_new
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/UART_RX_FIFO/tb_UART_RX_FIFO.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_UART_RX_FIFO

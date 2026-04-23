@@ -1,0 +1,181 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.1 (win64) Build 2188600 Wed Apr  4 18:40:38 MDT 2018
+| Date         : Mon Apr  6 15:50:48 2026
+| Host         : DESKTOP-V1BSHV7 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file APB_UART_interface_control_sets_placed.rpt
+| Design       : APB_UART_interface
+| Device       : xc7a35ti
+-----------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |   104 |
+| Unused register locations in slices containing registers |   436 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      1 |           25 |
+|      2 |            5 |
+|      3 |           16 |
+|      4 |           10 |
+|      5 |           16 |
+|      6 |           10 |
+|      7 |            9 |
+|      8 |            3 |
+|      9 |            1 |
+|     10 |            1 |
+|     12 |            1 |
+|     13 |            4 |
+|     15 |            1 |
+|    16+ |            2 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              60 |           17 |
+| No           | No                    | Yes                    |              56 |           22 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |             392 |          154 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++------------------------------+--------------------------------------------+---------------------------------------+------------------+----------------+
+|         Clock Signal         |                Enable Signal               |            Set/Reset Signal           | Slice Load Count | Bel Load Count |
++------------------------------+--------------------------------------------+---------------------------------------+------------------+----------------+
+|  BAUDTICK_OBUF_BUFG          | inst_tf/inst_tx/tx_s_out_i_1_n_0           | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[7][7]_i_1_n_0     | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[6][7]_i_1_n_0     | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_rx/rx_p_out[7]_i_1_n_0        | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_rx/rx_p_out[7]_i_1_n_0        | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[14][7]_i_1__0_n_0 | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[3][7]_i_1_n_0     | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[15][7]_i_1__0_n_0 | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[5][7]_i_1_n_0     | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[4][7]_i_1_n_0     | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[0][7]_i_1_n_0     | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[5][7]_i_1_n_0     | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[0][7]_i_1_n_0     | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[11][7]_i_1_n_0    | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[2][7]_i_1_n_0     | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[13][7]_i_1_n_0    | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[2][7]_i_1_n_0     | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[9][7]_i_1_n_0     | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[8][7]_i_1_n_0     | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[10][7]_i_1_n_0    | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[1][7]_i_1_n_0     | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[3][7]_i_1_n_0     | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[1][7]_i_1_n_0     | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[6][7]_i_1_n_0     | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              1 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[7][7]_i_1_n_0     | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              1 |
+|  inst/inst/clk_out1          |                                            | rst_sync[1]_i_1_n_0                   |                1 |              2 |
+|  inst/inst/clk_out1          |                                            | inst_reg/PRDATA_reg[16]_0             |                1 |              2 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[12][7]_i_1_n_0    | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              2 |
+|  inst/inst/clk_out1          | inst_reg/TX_DATA[7]_i_1_n_0                | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              2 |
+|  inst_rf/inst_rx/rx_clock_16 |                                            | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              2 |
+|  inst/inst/clk_out1          | inst_reg/PRDATA[19]_i_1_n_0                | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_reg/BAUDDIV[19]_i_1_n_0               | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                3 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[7][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[10][7]_i_1__0_n_0 | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[11][7]_i_1__0_n_0 | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[6][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[1][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[0][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[9][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[5][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[2][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[8][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[14][7]_i_1_n_0    | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[3][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[4][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[15][7]_i_1_n_0    | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              3 |
+|  inst/inst/clk_out1          | inst_reg/INTSTATUS[3]_i_1_n_0              | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                2 |              4 |
+|  inst/inst/clk_out1          | inst_reg/STATE_0                           | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              4 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[13][7]_i_1__0_n_0 | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              4 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[13][7]_i_1__0_n_0 | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                1 |              4 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[12][7]_i_1__0_n_0 | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              4 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[12][7]_i_1__0_n_0 | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                3 |              4 |
+|  inst_rf/inst_rx/rx_clock_16 | inst_rf/inst_rx/count                      | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              4 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_rx/counter[3]_i_1_n_0         | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              4 |
+|  BAUDTICK_OBUF_BUFG          | inst_tf/inst_tx/bit_count[3]_i_1_n_0       | inst_rf/inst_rx/counter_reg[3]_0      |                2 |              4 |
+|  inst/inst/clk_out1          | inst_reg/PRDATA[19]_i_1_n_0                | inst_reg/PRDATA_reg[16]_0             |                1 |              4 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[15][7]_i_1_n_0    | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[10][7]_i_1__0_n_0 | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                2 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[0][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[3][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[8][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[4][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[7][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[9][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                2 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[6][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[14][7]_i_1_n_0    | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[5][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[1][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[11][7]_i_1__0_n_0 | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/wr_ptr0               | inst_rf/inst_rx/counter_reg[3]_0      |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/mem[2][7]_i_1__0_n_0  | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  inst/inst/clk_out1          | inst_tf/inst_TX_FIFO/wr_ptr0               | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                1 |              5 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[1][7]_i_1_n_0     | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                1 |              6 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[2][7]_i_1_n_0     | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                1 |              6 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[12][7]_i_1_n_0    | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                1 |              6 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[5][7]_i_1_n_0     | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                1 |              6 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[6][7]_i_1_n_0     | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                2 |              6 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[7][7]_i_1_n_0     | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                2 |              6 |
+|  inst/inst/clk_out1          | inst_reg/TX_DATA[7]_i_1_n_0                | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                2 |              6 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[0][7]_i_1_n_0     | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                3 |              6 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[3][7]_i_1_n_0     | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                1 |              6 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_rx/rx_p_out[7]_i_1_n_0        | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                2 |              6 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[10][7]_i_1_n_0    | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                2 |              7 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[11][7]_i_1_n_0    | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                1 |              7 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[15][7]_i_1__0_n_0 | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                2 |              7 |
+|  inst/inst/clk_out1          | inst_reg/CTRL                              | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                6 |              7 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[4][7]_i_1_n_0     | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                2 |              7 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[13][7]_i_1_n_0    | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                2 |              7 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[8][7]_i_1_n_0     | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                2 |              7 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[14][7]_i_1__0_n_0 | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                1 |              7 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_RX_FIFO/mem[9][7]_i_1_n_0     | inst_rf/inst_RX_FIFO/mem_reg[4][7]_0  |                2 |              7 |
+|  inst/inst/clk_out1          | inst_reg/BAUDDIV[19]_i_1_n_0               | inst_rf/inst_rx/counter_reg[3]_0      |                7 |              8 |
+|  BAUDTICK_OBUF_BUFG          | inst_rf/inst_rx/out_reg[7]_i_1_n_0         | inst_rf/inst_rx/counter_reg[3]_0      |                3 |              8 |
+|  BAUDTICK_OBUF_BUFG          | inst_tf/inst_tx/data_reg_0                 | inst_rf/inst_rx/counter_reg[3]_0      |                2 |              8 |
+|  inst/inst/clk_out1          | inst_reg/BAUDDIV[19]_i_1_n_0               | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                6 |              9 |
+|  inst/inst/clk_out1          |                                            | inst_rf/inst_rx/counter_reg[3]_0      |                4 |             10 |
+|  BAUDTICK_OBUF_BUFG          |                                            | inst_rf/inst_rx/counter_reg[3]_0      |                3 |             12 |
+|  inst/inst/clk_out1          | inst_rf/inst_RX_FIFO/rx_fifo_rd_en         | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                9 |             13 |
+|  BAUDTICK_OBUF_BUFG          | inst_tf/inst_TX_FIFO/rd_ptr0               | inst_rf/inst_rx/counter_reg[3]_0      |               10 |             13 |
+|  inst/inst/clk_out1          | inst_reg/PRDATA[19]_i_1_n_0                | inst_rf/inst_rx/counter_reg[3]_0      |                4 |             13 |
+|  inst/inst/clk_out1          |                                            | inst_tf/inst_TX_FIFO/mem_reg[12][7]_0 |                8 |             13 |
+|  inst/inst/clk_out1          |                                            | inst_tf/inst_TX_FIFO/mem_reg[14][1]_0 |                4 |             15 |
+|  inst/inst/clk_out1          |                                            |                                       |                9 |             30 |
+|  BAUDTICK_OBUF_BUFG          |                                            |                                       |                8 |             30 |
++------------------------------+--------------------------------------------+---------------------------------------+------------------+----------------+
+
+

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Mon Apr  6 15:46:29 2026
+# Process ID: 11464
+# Current directory: C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/APB_UART_interface.runs/synth_1
+# Command line: vivado.exe -log APB_UART_interface.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source APB_UART_interface.tcl
+# Log file: C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/APB_UART_interface.runs/synth_1/APB_UART_interface.vds
+# Journal file: C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/APB_UART_interface.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source APB_UART_interface.tcl -notrace

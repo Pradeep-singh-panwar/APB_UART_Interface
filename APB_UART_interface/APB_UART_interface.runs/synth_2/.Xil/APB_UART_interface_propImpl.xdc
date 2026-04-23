@@ -1,0 +1,7 @@
+set_property SRC_FILE_INFO {cfile:{C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/APB_UART_INTERFACE_XDC.xdc} rfile:../../../APB_UART_INTERFACE_XDC.xdc id:1} [current_design]
+set_property src_info {type:XDC file:1 line:23 export:INPUT save:INPUT read:READ} [current_design]
+set_property IOSTANDARD LVCMOS33 [get_ports PRESETn]
+set_property src_info {type:XDC file:1 line:52 export:INPUT save:INPUT read:READ} [current_design]
+set_property PULLUP TRUE [get_ports PRESETn]
+set_property src_info {type:XDC file:1 line:134 export:INPUT save:INPUT read:READ} [current_design]
+set_output_delay -max 1.5 -clock [get_clocks BAUDTICK] [get_ports TXD ]

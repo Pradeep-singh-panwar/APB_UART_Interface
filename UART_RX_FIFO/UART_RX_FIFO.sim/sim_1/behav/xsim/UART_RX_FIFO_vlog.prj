@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../ASYNC_FIFO/ASYNC_FIFO.v" \
+"../../../../../B2G_convertor/B2G_convertor.v" \
+"../../../../../G2B_convertor/G2B_convertor.v" \
+"../../../../../UART_rx_new/UART_rx_new.v" \
+"../../../../UART_RX_FIFO.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

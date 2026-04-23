@@ -1,0 +1,19 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../APB_UART_REG/APB_UART_REG.v" \
+"../../../../APB_UART_interface.v" \
+"../../../../../ASYNC_FIFO/ASYNC_FIFO.v" \
+"../../../../../B2G_convertor/B2G_convertor.v" \
+"../../../../../G2B_convertor/G2B_convertor.v" \
+"../../../../../UART_RX_FIFO/UART_RX_FIFO.v" \
+"../../../../../UART_TX_FIFO/UART_TX_FIFO.v" \
+"../../../../../UART_rx_new/UART_rx_new.v" \
+"../../../../../UART_tx_new/UART_tx_new.v" \
+"../../../../../baud_clock_ganerator.v" \
+"../../../../tb_APB_UART_interface.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

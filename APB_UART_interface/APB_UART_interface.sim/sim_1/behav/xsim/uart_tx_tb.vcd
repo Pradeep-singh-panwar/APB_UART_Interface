@@ -1,0 +1,1547 @@
+$date
+   Tue Jul  8 15:54:50 2025
+$end
+$version
+  2018.1
+$end
+$timescale
+  1ps
+$end
+$scope module tb_APB_UART_TX $end
+$var reg 1 ! PCLK $end
+$var reg 1 " PRESETn $end
+$var wire 1 # RXD $end
+$var wire 1 $ TXD $end
+$var reg 1 % PSEL $end
+$var reg 1 & PENABLE $end
+$var reg 1 ' PWRITE $end
+$var reg 10 ( PADDR [11:2] $end
+$var reg 32 ) PWDATA [31:0] $end
+$var wire 32 * PRDATA [31:0] $end
+$var wire 1 + PREADY $end
+$var wire 1 , PSLVERR $end
+$var wire 1 - BAUDTICK $end
+$var wire 1 . TXINT $end
+$var wire 1 / RXINT $end
+$var wire 1 0 TXOVRINT $end
+$var wire 1 1 RXOVRINT $end
+$var wire 1 2 UARTINT $end
+$var wire 2 3 tx_P_state [1:0] $end
+$var integer 32 4 i $end
+$scope module dut $end
+$var wire 1 5 RXD $end
+$var wire 1 $ TXD $end
+$var wire 1 6 PCLK $end
+$var wire 1 7 PRESETn $end
+$var wire 1 8 PSEL $end
+$var wire 10 9 PADDR [11:2] $end
+$var wire 1 : PENABLE $end
+$var wire 1 ; PWRITE $end
+$var wire 32 < PWDATA [31:0] $end
+$var reg 8 = TX_DATA [7:0] $end
+$var wire 1 + PREADY $end
+$var wire 1 , PSLVERR $end
+$var wire 8 > RX_DATA [7:0] $end
+$var wire 32 * PRDATA [31:0] $end
+$var wire 1 - BAUDTICK $end
+$var wire 1 . TXINT $end
+$var wire 1 / RXINT $end
+$var wire 1 0 TXOVRINT $end
+$var wire 1 1 RXOVRINT $end
+$var wire 1 2 UARTINT $end
+$var wire 1 ? TX_en $end
+$var wire 8 @ tx_data [7:0] $end
+$var wire 8 A rx_data [7:0] $end
+$var wire 1 B tx_full $end
+$var wire 1 C rx_full $end
+$var wire 1 D tx_empty $end
+$var wire 1 E rx_empty $end
+$var wire 20 F baud_div [19:0] $end
+$scope module inst_rf $end
+$var wire 1 6 clock $end
+$var wire 1 - clock_x $end
+$var wire 1 7 reset $end
+$var wire 1 5 RXD $end
+$var wire 8 A fifo_p_out [7:0] $end
+$var wire 1 E rx_fifo_empty $end
+$var wire 1 C rx_fifo_full $end
+$var wire 8 G rx_out_fifo_in [7:0] $end
+$var wire 1 H valid_wire $end
+$var wire 1 I rx_fifo_wr_en $end
+$var wire 1 J rx_fifo_rd_en $end
+$scope module inst_rx $end
+$var wire 1 5 rx_s_in $end
+$var wire 1 - rx_clock $end
+$var wire 1 7 rx_reset $end
+$var reg 8 K rx_p_out [7:0] $end
+$var reg 1 L valid $end
+$var reg 1 M rx_l_s $end
+$var reg 8 N out_reg [7:0] $end
+$var reg 2 O P_state [1:0] $end
+$var reg 2 P N_state [1:0] $end
+$var reg 1 Q rx_clock_16 $end
+$var reg 4 R count [3:0] $end
+$var reg 3 S count_8 [2:0] $end
+$var reg 4 T counter [3:0] $end
+$upscope $end
+$scope module inst_RX_FIFO $end
+$var wire 1 - wr_clock $end
+$var wire 1 7 wr_reset $end
+$var wire 1 I wr_en $end
+$var wire 8 G din [7:0] $end
+$var wire 1 6 rd_clock $end
+$var wire 1 7 rd_reset $end
+$var wire 1 J rd_en $end
+$var reg 8 U dout [7:0] $end
+$var wire 1 C full $end
+$var wire 1 E empty $end
+$var reg 5 V rd_ptr [4:0] $end
+$var reg 5 W wr_ptr [4:0] $end
+$var wire 5 X rd_ptr_g_sync_wire [4:0] $end
+$var wire 5 Y wr_ptr_g_sync_wire [4:0] $end
+$var reg 5 Z wr_ptr_sync_g_wire [4:0] $end
+$var reg 5 [ rd_ptr_sync_g_wire [4:0] $end
+$var wire 5 \ wr_ptr_b_out_wire [4:0] $end
+$var wire 5 ] rd_ptr_b_out_wire [4:0] $end
+$var reg 5 ^ wr_ptr_sync_sync_wire [4:0] $end
+$var reg 5 _ rd_ptr_sync_sync_wire [4:0] $end
+$var reg 5 ` wr_ptr_flop_sync_wire [4:0] $end
+$var reg 5 a rd_ptr_flop_sync_wire [4:0] $end
+$var parameter 32 b depth [31:0] $end
+$var parameter 32 c width [31:0] $end
+$var parameter 32 d ptr_width [31:0] $end
+$var parameter 32 e ptr_1up [31:0] $end
+$scope module inst_b2g_w $end
+$var wire 5 f b_rd_ptr [4:0] $end
+$var wire 5 g b_wr_ptr [4:0] $end
+$var wire 5 X g_2_sync_rd_ptr [4:0] $end
+$var wire 5 Y g_2_sync_wr_ptr [4:0] $end
+$var parameter 32 h depth [31:0] $end
+$var parameter 32 i ptr_width [31:0] $end
+$var parameter 32 j width [31:0] $end
+$var parameter 32 k ptr_1up [31:0] $end
+$upscope $end
+$scope module inst_g2b_w $end
+$var wire 5 l sync_2_g_rd_ptr [4:0] $end
+$var wire 5 m sync_2_g_wr_ptr [4:0] $end
+$var wire 5 ] b_sync_rd_ptr [4:0] $end
+$var wire 5 \ b_sync_wr_ptr [4:0] $end
+$var parameter 32 n width [31:0] $end
+$var parameter 32 o depth [31:0] $end
+$var parameter 32 p ptr_width [31:0] $end
+$var parameter 32 q ptr_1up [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module inst_tf $end
+$var wire 1 6 clock $end
+$var wire 1 - clock_x $end
+$var wire 1 7 reset $end
+$var wire 1 ? TX_en $end
+$var wire 8 @ fifo_p_in [7:0] $end
+$var wire 1 $ TXD $end
+$var wire 1 D tx_fifo_empty $end
+$var wire 1 B tx_fifo_full $end
+$var wire 8 r tx_fifo_data_out [7:0] $end
+$var wire 1 s completer_wire $end
+$var wire 1 t tx_fifo_wr_en $end
+$var wire 1 u tx_fifo_rd_en $end
+$var reg 1 v wr_en_indicator_x $end
+$var reg 2 w count [1:0] $end
+$scope module inst_tx $end
+$var wire 1 - tx_clock $end
+$var wire 1 7 tx_reset $end
+$var wire 1 ? tx_en $end
+$var wire 8 r tx_p_in [7:0] $end
+$var reg 1 x tx_s_out $end
+$var reg 1 y completer $end
+$var reg 2 z P_state [1:0] $end
+$var reg 2 { N_state [1:0] $end
+$var reg 4 | clk_count [3:0] $end
+$var reg 4 } bit_count [3:0] $end
+$var reg 8 ~ data_reg [7:0] $end
+$upscope $end
+$scope module inst_TX_FIFO $end
+$var wire 1 6 wr_clock $end
+$var wire 1 7 wr_reset $end
+$var wire 1 t wr_en $end
+$var wire 8 @ din [7:0] $end
+$var wire 1 - rd_clock $end
+$var wire 1 7 rd_reset $end
+$var wire 1 u rd_en $end
+$var reg 8 !! dout [7:0] $end
+$var wire 1 B full $end
+$var wire 1 D empty $end
+$var reg 5 "! rd_ptr [4:0] $end
+$var reg 5 #! wr_ptr [4:0] $end
+$var wire 5 $! rd_ptr_g_sync_wire [4:0] $end
+$var wire 5 %! wr_ptr_g_sync_wire [4:0] $end
+$var reg 5 &! wr_ptr_sync_g_wire [4:0] $end
+$var reg 5 '! rd_ptr_sync_g_wire [4:0] $end
+$var wire 5 (! wr_ptr_b_out_wire [4:0] $end
+$var wire 5 )! rd_ptr_b_out_wire [4:0] $end
+$var reg 5 *! wr_ptr_sync_sync_wire [4:0] $end
+$var reg 5 +! rd_ptr_sync_sync_wire [4:0] $end
+$var reg 5 ,! wr_ptr_flop_sync_wire [4:0] $end
+$var reg 5 -! rd_ptr_flop_sync_wire [4:0] $end
+$var parameter 32 .! depth [31:0] $end
+$var parameter 32 /! width [31:0] $end
+$var parameter 32 0! ptr_width [31:0] $end
+$var parameter 32 1! ptr_1up [31:0] $end
+$scope module inst_b2g_w $end
+$var wire 5 2! b_rd_ptr [4:0] $end
+$var wire 5 3! b_wr_ptr [4:0] $end
+$var wire 5 $! g_2_sync_rd_ptr [4:0] $end
+$var wire 5 %! g_2_sync_wr_ptr [4:0] $end
+$var parameter 32 4! depth [31:0] $end
+$var parameter 32 5! ptr_width [31:0] $end
+$var parameter 32 6! width [31:0] $end
+$var parameter 32 7! ptr_1up [31:0] $end
+$upscope $end
+$scope module inst_g2b_w $end
+$var wire 5 8! sync_2_g_rd_ptr [4:0] $end
+$var wire 5 9! sync_2_g_wr_ptr [4:0] $end
+$var wire 5 )! b_sync_rd_ptr [4:0] $end
+$var wire 5 (! b_sync_wr_ptr [4:0] $end
+$var parameter 32 :! width [31:0] $end
+$var parameter 32 ;! depth [31:0] $end
+$var parameter 32 <! ptr_width [31:0] $end
+$var parameter 32 =! ptr_1up [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module inst_brg $end
+$var wire 1 6 g_clock $end
+$var wire 1 7 g_reset $end
+$var wire 20 F divisor [19:0] $end
+$var reg 1 >! baud_clk $end
+$var reg 20 ?! counter [19:0] $end
+$upscope $end
+$scope module inst_reg $end
+$var wire 1 6 PCLK $end
+$var wire 1 7 PRESETn $end
+$var wire 1 8 PSEL $end
+$var wire 10 9 PADDR [11:2] $end
+$var wire 1 : PENABLE $end
+$var wire 1 ; PWRITE $end
+$var wire 32 < PWDATA [31:0] $end
+$var reg 8 @! TX_DATA [7:0] $end
+$var wire 1 + PREADY $end
+$var wire 1 , PSLVERR $end
+$var wire 8 A RX_DATA [7:0] $end
+$var reg 32 A! PRDATA [31:0] $end
+$var wire 1 B tx_full $end
+$var wire 1 C rx_full $end
+$var wire 1 D tx_empty $end
+$var reg 1 B! TXen $end
+$var reg 1 C! RXEN $end
+$var reg 20 D! BAUDDIV [19:0] $end
+$var reg 1 E! TXINT $end
+$var reg 1 F! RXINT $end
+$var reg 1 G! TXOVRINT $end
+$var reg 1 H! RXOVRINT $end
+$var wire 1 2 UARTINT $end
+$var reg 4 I! STATE [3:0] $end
+$var reg 7 J! CTRL [6:0] $end
+$var reg 4 K! INTSTATUS [3:0] $end
+$var reg 1 L! RXOVR $end
+$var reg 1 M! TXOVR $end
+$var reg 1 N! TXFULL $end
+$var reg 1 O! RXFULL $end
+$var reg 1 P! TXINTEN $end
+$var reg 1 Q! RXINTEN $end
+$upscope $end
+$upscope $end
+$scope task apb_write $end
+$var reg 10 R! addr [11:2] $end
+$var reg 32 S! data [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+bx !!
+0"
+b0 "!
+z#
+b0 #!
+1$
+b0 $!
+0%
+b0 %!
+0&
+bx &!
+0'
+bx '!
+bx (
+bx (!
+bx )
+bx )!
+bx *
+bx *!
+0+
+bx +!
+0,
+bx ,!
+0-
+bx -!
+0.
+b10000 .!
+0/
+b1000 /!
+00
+b100 0!
+01
+b101 1!
+02
+b0 2!
+b0 3
+b0 3!
+bx 4
+b10000 4!
+15
+b100 5!
+06
+b1000 6!
+07
+b101 7!
+08
+bx 8!
+bx 9
+bx 9!
+0:
+b1000 :!
+0;
+b10000 ;!
+bx <
+b100 <!
+bx =
+b101 =!
+b0 >
+0>!
+x?
+b0 ?!
+bx @
+bx @!
+bx A
+bx A!
+xB
+xB!
+xC
+xC!
+xD
+b0 D!
+xE
+0E!
+b0 F
+0F!
+b0 G
+0G!
+0H
+0H!
+0I
+b0 I!
+xJ
+b0 J!
+b0 K
+b0 K!
+0L
+0L!
+0M
+0M!
+b0 N
+0N!
+b0 O
+0O!
+b1 P
+xP!
+0Q
+xQ!
+b0 R
+b0 R!
+b0 S
+b0 S!
+b0 T
+bx U
+b0 V
+b0 W
+b0 X
+b0 Y
+bx Z
+bx [
+bx \
+bx ]
+bx ^
+bx _
+bx `
+bx a
+b10000 b
+b1000 c
+b100 d
+b101 e
+b0 f
+b0 g
+b10000 h
+b100 i
+b1000 j
+b101 k
+bx l
+bx m
+b1000 n
+b10000 o
+b100 p
+b101 q
+bx r
+1s
+0t
+xu
+0v
+b0 w
+1x
+1y
+b0 z
+b0 {
+b0 |
+b0 }
+b0 ~
+$end
+#5000
+1!
+b0 ,!
+16
+b0 a
+#10000
+0!
+06
+#15000
+1!
+16
+#20000
+0!
+06
+#25000
+1!
+1"
+16
+17
+b1 ?!
+xL!
+xM!
+xN!
+xO!
+#30000
+0!
+06
+#35000
+1!
+1%
+1&
+1'
+b10000 (
+b10110110 )
+1+
+16
+18
+b10000 9
+1:
+1;
+b10110110 <
+b10 ?!
+b10110110 D!
+b10110110 F
+#40000
+0!
+06
+#45000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b11 ?!
+#50000
+0!
+06
+#55000
+1!
+1%
+1&
+1'
+b1000 (
+b1 )
+1+
+16
+18
+b1000 9
+1:
+1;
+b1 <
+0?
+b100 ?!
+0B!
+0C!
+b1 J!
+0P!
+0Q!
+#60000
+0!
+06
+#65000
+1!
+0%
+0&
+0'
+0+
+b0 4
+16
+08
+0:
+0;
+b101 ?!
+0L!
+0M!
+#70000
+0!
+06
+#75000
+1!
+1%
+1&
+1'
+b0 (
+b1101000 )
+1+
+16
+18
+b0 9
+1:
+1;
+b1101000 <
+b110 ?!
+b1101000 @
+b1101000 @!
+#80000
+0!
+06
+#85000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b111 ?!
+#90000
+0!
+06
+#95000
+1!
+1%
+1&
+1'
+b1100 (
+b10 )
+1+
+10
+11
+12
+16
+18
+b1100 9
+1:
+1;
+b10 <
+b1000 ?!
+1G!
+1H!
+b10 K!
+#100000
+0!
+06
+#105000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b1001 ?!
+#110000
+0!
+06
+#115000
+1!
+16
+b1010 ?!
+#120000
+0!
+06
+#125000
+1!
+16
+b1011 ?!
+#130000
+0!
+06
+#135000
+1!
+16
+b1100 ?!
+#140000
+0!
+06
+#145000
+1!
+16
+b1101 ?!
+#150000
+0!
+06
+#155000
+1!
+16
+b1110 ?!
+#160000
+0!
+06
+#165000
+1!
+16
+b1111 ?!
+#170000
+0!
+06
+#175000
+1!
+16
+b10000 ?!
+#180000
+0!
+06
+#185000
+1!
+16
+b10001 ?!
+#190000
+0!
+06
+#195000
+1!
+16
+b10010 ?!
+#200000
+0!
+06
+#205000
+1!
+b1 4
+16
+b10011 ?!
+#210000
+0!
+06
+#215000
+1!
+1%
+1&
+1'
+b0 (
+b101110 )
+1+
+16
+18
+b0 9
+1:
+1;
+b101110 <
+b10100 ?!
+b101110 @
+b101110 @!
+#220000
+0!
+06
+#225000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b10101 ?!
+#230000
+0!
+06
+#235000
+1!
+1%
+1&
+1'
+b1100 (
+b10 )
+1+
+16
+18
+b1100 9
+1:
+1;
+b10 <
+b10110 ?!
+#240000
+0!
+06
+#245000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b10111 ?!
+#250000
+0!
+06
+#255000
+1!
+16
+b11000 ?!
+#260000
+0!
+06
+#265000
+1!
+16
+b11001 ?!
+#270000
+0!
+06
+#275000
+1!
+16
+b11010 ?!
+#280000
+0!
+06
+#285000
+1!
+16
+b11011 ?!
+#290000
+0!
+06
+#295000
+1!
+16
+b11100 ?!
+#300000
+0!
+06
+#305000
+1!
+16
+b11101 ?!
+#310000
+0!
+06
+#315000
+1!
+16
+b11110 ?!
+#320000
+0!
+06
+#325000
+1!
+16
+b11111 ?!
+#330000
+0!
+06
+#335000
+1!
+16
+b100000 ?!
+#340000
+0!
+06
+#345000
+1!
+b10 4
+16
+b100001 ?!
+#350000
+0!
+06
+#355000
+1!
+1%
+1&
+1'
+b0 (
+b10100101 )
+1+
+16
+18
+b0 9
+1:
+1;
+b10100101 <
+b100010 ?!
+b10100101 @
+b10100101 @!
+#360000
+0!
+06
+#365000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b100011 ?!
+#370000
+0!
+06
+#375000
+1!
+1%
+1&
+1'
+b1100 (
+b10 )
+1+
+16
+18
+b1100 9
+1:
+1;
+b10 <
+b100100 ?!
+#380000
+0!
+06
+#385000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b100101 ?!
+#390000
+0!
+06
+#395000
+1!
+16
+b100110 ?!
+#400000
+0!
+06
+#405000
+1!
+16
+b100111 ?!
+#410000
+0!
+06
+#415000
+1!
+16
+b101000 ?!
+#420000
+0!
+06
+#425000
+1!
+16
+b101001 ?!
+#430000
+0!
+06
+#435000
+1!
+16
+b101010 ?!
+#440000
+0!
+06
+#445000
+1!
+16
+b101011 ?!
+#450000
+0!
+06
+#455000
+1!
+16
+b101100 ?!
+#460000
+0!
+06
+#465000
+1!
+16
+b101101 ?!
+#470000
+0!
+06
+#475000
+1!
+16
+b101110 ?!
+#480000
+0!
+06
+#485000
+1!
+b11 4
+16
+b101111 ?!
+#490000
+0!
+06
+#495000
+1!
+1%
+1&
+1'
+b0 (
+b111100 )
+1+
+16
+18
+b0 9
+1:
+1;
+b111100 <
+b110000 ?!
+b111100 @
+b111100 @!
+#500000
+0!
+06
+#505000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b110001 ?!
+#510000
+0!
+06
+#515000
+1!
+1%
+1&
+1'
+b1100 (
+b10 )
+1+
+16
+18
+b1100 9
+1:
+1;
+b10 <
+b110010 ?!
+#520000
+0!
+06
+#525000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b110011 ?!
+#530000
+0!
+06
+#535000
+1!
+16
+b110100 ?!
+#540000
+0!
+06
+#545000
+1!
+16
+b110101 ?!
+#550000
+0!
+06
+#555000
+1!
+16
+b110110 ?!
+#560000
+0!
+06
+#565000
+1!
+16
+b110111 ?!
+#570000
+0!
+06
+#575000
+1!
+16
+b111000 ?!
+#580000
+0!
+06
+#585000
+1!
+16
+b111001 ?!
+#590000
+0!
+06
+#595000
+1!
+16
+b111010 ?!
+#600000
+0!
+06
+#605000
+1!
+16
+b111011 ?!
+#610000
+0!
+06
+#615000
+1!
+16
+b111100 ?!
+#620000
+0!
+06
+#625000
+1!
+b100 4
+16
+b111101 ?!
+#630000
+0!
+06
+#635000
+1!
+1%
+1&
+1'
+b0 (
+b1010101 )
+1+
+16
+18
+b0 9
+1:
+1;
+b1010101 <
+b111110 ?!
+b1010101 @
+b1010101 @!
+#640000
+0!
+06
+#645000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b111111 ?!
+#650000
+0!
+06
+#655000
+1!
+1%
+1&
+1'
+b1100 (
+b10 )
+1+
+16
+18
+b1100 9
+1:
+1;
+b10 <
+b1000000 ?!
+#660000
+0!
+06
+#665000
+1!
+0%
+0&
+0'
+0+
+16
+08
+0:
+0;
+b1000001 ?!
+#670000
+0!
+06
+#675000
+1!
+16
+b1000010 ?!
+#680000
+0!
+06
+#685000
+1!
+16
+b1000011 ?!
+#690000
+0!
+06
+#695000
+1!
+16
+b1000100 ?!
+#700000
+0!
+06
+#705000
+1!
+16
+b1000101 ?!
+#710000
+0!
+06
+#715000
+1!
+16
+b1000110 ?!
+#720000
+0!
+06
+#725000
+1!
+16
+b1000111 ?!
+#730000
+0!
+06
+#735000
+1!
+16
+b1001000 ?!
+#740000
+0!
+06
+#745000
+1!
+16
+b1001001 ?!
+#750000
+0!
+06
+#755000
+1!
+16
+b1001010 ?!
+#760000
+0!
+06
+#765000
+1!
+b101 4
+16
+b1001011 ?!
+#770000
+0!
+06
+#775000
+1!
+16
+b1001100 ?!
+#780000
+0!
+06
+#785000
+1!
+16
+b1001101 ?!
+#790000
+0!
+06
+#795000
+1!
+16
+b1001110 ?!
+#800000
+0!
+06
+#805000
+1!
+16
+b1001111 ?!
+#810000
+0!
+06
+#815000
+1!
+16
+b1010000 ?!
+#820000
+0!
+06
+#825000
+1!
+16
+b1010001 ?!
+#830000
+0!
+06
+#835000
+1!
+16
+b1010010 ?!
+#840000
+0!
+06
+#845000
+1!
+16
+b1010011 ?!
+#850000
+0!
+06
+#855000
+1!
+16
+b1010100 ?!
+#860000
+0!
+06
+#865000
+1!
+16
+b1010101 ?!
+#870000
+0!
+06
+#875000
+1!
+16
+b1010110 ?!
+#880000
+0!
+06
+#885000
+1!
+16
+b1010111 ?!
+#890000
+0!
+06
+#895000
+1!
+16
+b1011000 ?!
+#900000
+0!
+06
+#905000
+1!
+16
+b1011001 ?!
+#910000
+0!
+06
+#915000
+1!
+16
+b1011010 ?!
+#920000
+0!
+06
+#925000
+1!
+16
+b1011011 ?!
+#930000
+0!
+06
+#935000
+1!
+16
+b1011100 ?!
+#940000
+0!
+06
+#945000
+1!
+16
+b1011101 ?!
+#950000
+0!
+06
+#955000
+1!
+16
+b1011110 ?!
+#960000
+0!
+06
+#965000
+1!
+16
+b1011111 ?!
+#970000
+0!
+06
+#975000
+1!
+16
+b1100000 ?!
+#980000
+0!
+06
+#985000
+1!
+16
+b1100001 ?!
+#990000
+0!
+06
+#995000
+1!
+16
+b1100010 ?!
+#1000000
+0!
+06
+#1005000
+1!
+16
+b1100011 ?!
+#1010000
+0!
+06
+#1015000
+1!
+16
+b1100100 ?!
+#1020000
+0!
+06
+#1025000
+1!
+16
+b1100101 ?!
+#1030000
+0!
+06
+#1035000
+1!
+16
+b1100110 ?!
+#1040000
+0!
+06
+#1045000
+1!
+16
+b1100111 ?!
+#1050000
+0!
+06
+#1055000
+1!
+16
+b1101000 ?!
+#1060000
+0!
+06
+#1065000
+1!
+16
+b1101001 ?!
+#1070000
+0!
+06
+#1075000
+1!
+16
+b1101010 ?!
+#1080000
+0!
+06
+#1085000
+1!
+16
+b1101011 ?!
+#1090000
+0!
+06
+#1095000
+1!
+16
+b1101100 ?!
+#1100000
+0!
+06
+#1105000
+1!
+16
+b1101101 ?!
+#1110000
+0!
+06
+#1115000
+1!
+16
+b1101110 ?!
+#1120000
+0!
+06
+#1125000
+1!
+16
+b1101111 ?!
+#1130000
+0!
+06
+#1135000
+1!
+16
+b1110000 ?!
+#1140000
+0!
+06
+#1145000
+1!
+16
+b1110001 ?!
+#1150000
+0!
+06
+#1155000
+1!
+16
+b1110010 ?!
+#1160000
+0!
+06
+#1165000
+1!
+16
+b1110011 ?!
+#1170000
+0!
+06
+#1175000
+1!
+16
+b1110100 ?!
+#1180000
+0!
+06
+#1185000
+1!
+16
+b1110101 ?!
+#1190000
+0!
+06
+#1195000
+1!
+16
+b1110110 ?!
+#1200000
+0!
+06
+#1205000
+1!
+16
+b1110111 ?!
+#1210000
+0!
+06
+#1215000
+1!
+16
+b1111000 ?!
+#1220000
+0!
+06
+#1225000
+1!
+16
+b1111001 ?!
+#1230000
+0!
+06
+#1235000
+1!
+16
+b1111010 ?!
+#1240000
+0!
+06
+#1245000
+1!
+16
+b1111011 ?!
+#1250000
+0!
+06
+#1255000
+1!
+16
+b1111100 ?!
+#1260000
+0!
+06
+#1265000
+1!
+16

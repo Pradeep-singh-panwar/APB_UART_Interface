@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_APB_UART_RX_TX_combined_behav/xsimk.exe -simmode gui -wdb tb_APB_UART_RX_TX_combined_behav.wdb -simrunnum 0 -socket 51267
+Design successfully loaded
+Design Loading Memory Usage: 8108 KB (Peak: 8108 KB)
+Design Loading CPU Usage: 46 ms

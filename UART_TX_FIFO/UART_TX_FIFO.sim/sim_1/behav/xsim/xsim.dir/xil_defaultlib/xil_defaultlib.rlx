@@ -1,0 +1,11 @@
+0.6
+2018.1
+Apr  4 2018
+19:30:32
+C:/Users/Pradeep Panwar/vivado_practice/ASYNC_FIFO/ASYNC_FIFO.v,1752149311,verilog,,C:/Users/Pradeep Panwar/vivado_practice/B2G_convertor/B2G_convertor.v,,ASYNC_FIFO,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/B2G_convertor/B2G_convertor.v,1751868490,verilog,,C:/Users/Pradeep Panwar/vivado_practice/G2B_convertor/G2B_convertor.v,,B2G_convertor,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/G2B_convertor/G2B_convertor.v,1752149325,verilog,,C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.v,,G2B_convertor,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.sim/sim_1/behav/xsim/glbl.v,1522801934,verilog,,,,glbl,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.v,1752215948,verilog,,C:/Users/Pradeep Panwar/vivado_practice/UART_tx_new/UART_tx_new.v,,UART_TX_FIFO,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/tb_UART_TX_FIFO.v,1752127074,verilog,,,,tb_UART_TX_FIFO,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/UART_tx_new/UART_tx_new.v,1751541120,verilog,,C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/tb_UART_TX_FIFO.v,,UART_tx_new,,,,,,,,

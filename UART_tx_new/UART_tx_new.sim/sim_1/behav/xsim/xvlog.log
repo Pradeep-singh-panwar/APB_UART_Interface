@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/UART_tx_new/UART_tx_new.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module UART_tx_new
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/UART_tx_new/tb_UART_tx_new.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_UART_tx

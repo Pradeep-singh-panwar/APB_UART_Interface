@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/B2G_convertor/B2G_convertor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module B2G_convertor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/B2G_convertor/tb_B2G_convertor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_B2G_convertor

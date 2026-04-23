@@ -1,0 +1,16 @@
+0.6
+2018.1
+Apr  4 2018
+19:30:32
+C:/Users/Pradeep Panwar/vivado_practice/APB_UART_REG/APB_UART_REG.v,1752751731,verilog,,C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/APB_UART_interface.v,,APB_UART_REG,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/APB_UART_interface.sim/sim_1/behav/xsim/glbl.v,1522801934,verilog,,,,glbl,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/APB_UART_interface.v,1774594076,verilog,,C:/Users/Pradeep Panwar/vivado_practice/ASYNC_FIFO/ASYNC_FIFO.v,,APB_UART_interface,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/tb_APB_UART_interface.v,1752485912,verilog,,,,tb_APB_UART_loopback,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/ASYNC_FIFO/ASYNC_FIFO.v,1767171686,verilog,,C:/Users/Pradeep Panwar/vivado_practice/B2G_convertor/B2G_convertor.v,,ASYNC_FIFO,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/B2G_convertor/B2G_convertor.v,1751868490,verilog,,C:/Users/Pradeep Panwar/vivado_practice/G2B_convertor/G2B_convertor.v,,B2G_convertor,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/G2B_convertor/G2B_convertor.v,1752149325,verilog,,C:/Users/Pradeep Panwar/vivado_practice/UART_RX_FIFO/UART_RX_FIFO.v,,G2B_convertor,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/UART_RX_FIFO/UART_RX_FIFO.v,1751524225,verilog,,C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.v,,UART_RX_FIFO,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.v,1752473476,verilog,,C:/Users/Pradeep Panwar/vivado_practice/UART_rx_new/UART_rx_new.v,,UART_TX_FIFO,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/UART_rx_new/UART_rx_new.v,1752580828,verilog,,C:/Users/Pradeep Panwar/vivado_practice/UART_tx_new/UART_tx_new.v,,UART_rx_new,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/UART_tx_new/UART_tx_new.v,1752750029,verilog,,C:/Users/Pradeep Panwar/vivado_practice/baud_clock_ganerator.v,,UART_tx_new,,,,,,,,
+C:/Users/Pradeep Panwar/vivado_practice/baud_clock_ganerator.v,1751522776,verilog,,C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/tb_APB_UART_interface.v,,baud_rate_ganerator,,,,,,,,

@@ -1,0 +1,22 @@
+Vivado Simulator 2018.1
+Copyright 1986-1999, 2001-2017 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.1/bin/unwrapped/win64.o/xelab.exe -wto c420aec368ca4fb9b1f63cf7734ad580 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_APB_UART_loopback_behav xil_defaultlib.tb_APB_UART_loopback xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.UART_rx_new
+Compiling module xil_defaultlib.B2G_convertor_default
+Compiling module xil_defaultlib.G2B_convertor_default
+Compiling module xil_defaultlib.ASYNC_FIFO_default
+Compiling module xil_defaultlib.UART_RX_FIFO
+Compiling module xil_defaultlib.UART_tx_new
+Compiling module xil_defaultlib.UART_TX_FIFO
+Compiling module xil_defaultlib.baud_rate_ganerator
+Compiling module xil_defaultlib.APB_UART_REG
+Compiling module xil_defaultlib.APB_UART_interface
+Compiling module xil_defaultlib.tb_APB_UART_loopback
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_APB_UART_loopback_behav

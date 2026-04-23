@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_APB_UART_TX_only_behav/xsimk.exe -simmode gui -wdb tb_APB_UART_TX_only_behav.wdb -simrunnum 0 -socket 65236
+Design successfully loaded
+Design Loading Memory Usage: 8300 KB (Peak: 8300 KB)
+Design Loading CPU Usage: 77 ms
+Simulation completed
+Simulation Memory Usage: 17720 KB (Peak: 17720 KB)
+Simulation CPU Usage: 47140 ms

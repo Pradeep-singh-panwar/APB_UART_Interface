@@ -1,0 +1,17 @@
+#-----------------------------------------------------------
+# Webtalk v2018.1 (64-bit)
+# SW Build 2188600 on Wed Apr  4 18:40:38 MDT 2018
+# IP Build 2185939 on Wed Apr  4 20:55:05 MDT 2018
+# Start of session at: Mon Jul  7 10:39:21 2025
+# Process ID: 29744
+# Current directory: C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.sim/sim_1/behav/xsim
+# Command line: wbtcv.exe -mode batch -source C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.sim/sim_1/behav/xsim/xsim.dir/tb_UART_TX_FIFO_behav/webtalk/xsim_webtalk.tcl -notrace
+# Log file: C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.sim/sim_1/behav/xsim/webtalk.log
+# Journal file: C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.sim/sim_1/behav/xsim\webtalk.jou
+#-----------------------------------------------------------
+source C:/Users/Pradeep -notrace
+invalid command name "The"
+    while executing
+"The specified command line parameter '/querysettings' doesn't follow required format."
+    (file "C:/Users/Pradeep" line 1)
+INFO: [Common 17-206] Exiting Webtalk at Mon Jul  7 10:39:21 2025...

@@ -1,0 +1,1 @@
+-wto "e1da9d90a3dc49a28c83948e889b2d5b" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_UART_TX_FIFO_behav" "xil_defaultlib.tb_UART_TX_FIFO" "xil_defaultlib.glbl" -log "elaborate.log" 

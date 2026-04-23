@@ -1,0 +1,92 @@
+/*
+
+Xilinx Vivado v2018.1 (64-bit) [Major: 2018, Minor: 1]
+SW Build: 2188600 on Wed Apr  4 18:40:38 MDT 2018
+IP Build: 2185939 on Wed Apr  4 20:55:05 MDT 2018
+
+Process ID: 1420
+License: Customer
+
+Current time: 	Wed Apr 22 15:46:33 IST 2026
+Time zone: 	India Standard Time (Asia/Calcutta)
+
+OS: Windows 10
+OS Version: 10.0
+OS Architecture: amd64
+Available processors (cores): 8
+
+Screen size: 1536x864
+Screen resolution (DPI): 96
+Available screens: 1
+Available disk space: 268 GB
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+
+Java version: 	1.8.0_112 64-bit
+Java home: 	C:/Xilinx/Vivado/2018.1/tps/win64/jre
+Java executable location: 	C:/Xilinx/Vivado/2018.1/tps/win64/jre/bin/java.exe
+Java initial memory (-Xms): 	128 MB
+Java maximum memory (-Xmx):	 2 GB
+
+
+User name: 	Pradeep Panwar
+User home directory: C:/Users/Pradeep Panwar
+User working directory: C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO
+User country: 	IN
+User language: 	en
+User locale: 	en_IN
+
+RDI_BASEROOT: C:/Xilinx/Vivado
+HDI_APPROOT: C:/Xilinx/Vivado/2018.1
+RDI_DATADIR: C:/Xilinx/Vivado/2018.1/data
+RDI_BINDIR: C:/Xilinx/Vivado/2018.1/bin
+
+Vivado preferences file location: C:/Users/Pradeep Panwar/AppData/Roaming/Xilinx/Vivado/2018.1/vivado.xml
+Vivado preferences directory: C:/Users/Pradeep Panwar/AppData/Roaming/Xilinx/Vivado/2018.1/
+Vivado layouts directory: C:/Users/Pradeep Panwar/AppData/Roaming/Xilinx/Vivado/2018.1/layouts
+PlanAhead jar file location: 	C:/Xilinx/Vivado/2018.1/lib/classes/planAhead.jar
+Vivado log file location: 	C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/vivado.log
+Vivado journal file location: 	C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/vivado.jou
+Engine tmp dir: 	C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/.Xil/Vivado-1420-DESKTOP-V1BSHV7
+
+GUI allocated memory:	190 MB
+GUI max memory:		3,052 MB
+Engine allocated memory: 531 MB
+
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// [GUI Memory]: 25 MB (+24221kb) [00:00:05]
+// [Engine Memory]: 344 MB (+209549kb) [00:00:06]
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// TclEventType: PROJECT_OPEN_DIALOG
+// [GUI Memory]: 63 MB (+38166kb) [00:00:32]
+// [Engine Memory]: 514 MB (+159709kb) [00:00:32]
+// TclEventType: PROJECT_OPEN_DIALOG
+// Opening Vivado Project: C:\Users\Pradeep Panwar\vivado_practice\UART_TX_FIFO\UART_TX_FIFO.xpr. Version: Vivado v2018.1 
+// bv (ch):  Open Project : addNotify
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// Tcl Message: open_project {C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.xpr} 
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_NEW
+// [GUI Memory]: 69 MB (+2318kb) [00:00:35]
+// [Engine Memory]: 546 MB (+7156kb) [00:00:35]
+// HMemoryUtils.trashcanNow. Engine heap size: 558 MB. GUI used memory: 34 MB. Current time: 4/22/26 3:46:36 PM IST
+// Tcl Message: open_project {C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.xpr} 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified 
+// Tcl Message: INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.1/data/ip'. 
+// TclEventType: PROJECT_NEW
+// [Engine Memory]: 590 MB (+16669kb) [00:00:44]
+// Tcl Message: open_project: Time (s): cpu = 00:00:24 ; elapsed = 00:00:17 . Memory (MB): peak = 782.152 ; gain = 64.180 
+// Project name: UART_TX_FIFO; location: C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO; part: xc7k70tfbv676-1
+dismissDialog("Open Project"); // bv (ch)
+// WARNING: HTimer (FileMgr Design Graph Update Timer) is taking too long to process. Increasing delay to 3000 ms.
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+closeMainWindow("UART_TX_FIFO - [C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.xpr] - Vivado 2018.1"); // ch
+// HOptionPane Warning: 'A background task is running. Please wait until it completes to exit Vivado. If you choose to abort background task and exit immediately, you will lose all unsaved changes to project. (Background Task)'
+// Tcl Message: update_compile_order -fileset sources_1 

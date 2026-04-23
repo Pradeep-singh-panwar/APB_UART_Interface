@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_APB_UART_loopback_behav/xsimk.exe -simmode gui -wdb tb_APB_UART_loopback_behav.wdb -simrunnum 0 -socket 61412
+Design successfully loaded
+Design Loading Memory Usage: 7564 KB (Peak: 7564 KB)
+Design Loading CPU Usage: 61 ms
+Simulation completed
+Simulation Memory Usage: 16608 KB (Peak: 16608 KB)
+Simulation CPU Usage: 15171 ms

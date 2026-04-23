@@ -1,0 +1,7 @@
+Running: xsim.dir/baud_rate_ganerator_behav/xsimk.exe -simmode gui -wdb baud_rate_ganerator_behav.wdb -simrunnum 0 -socket 55437
+Design successfully loaded
+Design Loading Memory Usage: 8796 KB (Peak: 8796 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 9484 KB (Peak: 9484 KB)
+Simulation CPU Usage: 109 ms

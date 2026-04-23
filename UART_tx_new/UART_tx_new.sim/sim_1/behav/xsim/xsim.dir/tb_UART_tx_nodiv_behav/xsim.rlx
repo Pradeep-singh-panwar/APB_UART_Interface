@@ -1,0 +1,12 @@
+
+{ 
+    crc :  2182890289190155523  , 
+    ccp_crc :  0  , 
+    cmdline : " -wto 67e6e022b99243eab00b36ab725d4369 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_UART_tx_nodiv_behav xil_defaultlib.tb_UART_tx_nodiv xil_defaultlib.glbl" , 
+    buildDate : "Apr  4 2018" , 
+    buildTime : "19:30:32" , 
+    linkCmd : "C:\\Xilinx\\Vivado\\2018.1\\data\\..\\tps\\mingw\\6.2.0\\win64.o\\nt\\bin\\gcc.exe -Wa,-W  -O -Wl,--stack,104857600 -o \"xsim.dir/tb_UART_tx_nodiv_behav/xsimk.exe\"   \"xsim.dir/tb_UART_tx_nodiv_behav/obj/xsim_0.win64.obj\" \"xsim.dir/tb_UART_tx_nodiv_behav/obj/xsim_1.win64.obj\" \"C:\\Xilinx\\Vivado\\2018.1\\lib\\win64.o\\\\librdi_simulator_kernel.dll\"  \"C:\\Xilinx\\Vivado\\2018.1\\lib\\win64.o\\\\librdi_simbridge_kernel.dll\"" , 
+    aggregate_nets : 
+    [ 
+    ] 
+} 

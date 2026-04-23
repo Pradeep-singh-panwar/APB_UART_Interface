@@ -1,0 +1,22 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/APB_UART_REG/APB_UART_REG.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module APB_UART_REG
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/APB_UART_interface.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module APB_UART_interface
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/ASYNC_FIFO/ASYNC_FIFO.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ASYNC_FIFO
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/B2G_convertor/B2G_convertor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module B2G_convertor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/G2B_convertor/G2B_convertor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module G2B_convertor
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/UART_RX_FIFO/UART_RX_FIFO.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module UART_RX_FIFO
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/UART_TX_FIFO/UART_TX_FIFO.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module UART_TX_FIFO
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/UART_rx_new/UART_rx_new.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module UART_rx_new
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/UART_tx_new/UART_tx_new.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module UART_tx_new
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/baud_clock_ganerator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module baud_rate_ganerator
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Pradeep Panwar/vivado_practice/APB_UART_interface/tb_APB_UART_interface.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_APB_UART_loopback
